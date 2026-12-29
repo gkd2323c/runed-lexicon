@@ -28,7 +28,7 @@
    - `Dawnguard.esm`
    - `HearthFires.esm`
    - `Dragonborn.esm`
-   - Creation Club 内容：`cc*.esl`（按需全选；本项目现有 `dictionary/` 已覆盖大部分 CC 插件，可对照补缺）
+   - Creation Club 内容：`cc*.esl`
 3. 一次加载一个插件，逐个导出。不要一次全选混在一起，导出是一对一的。
 
 ### 3. 确认中文列有内容
