@@ -69,7 +69,6 @@ ESP / ESM
 corpus/                  回归事故与验证语料
 dictionary/              本地官方英中 XML 证据目录（公开仓库不附带原始语料）
 mods/                    本地 MOD 翻译工作目录（公开仓库不附带 MOD 文件）
-tools/                   本地外部工具与辅助数据入口
 .work/                   运行时中间产物（不进入版本管理）
 AGENTS.md                项目级 Agent 操作契约
 GLOBAL.md                Skyrim 全局语境
@@ -83,8 +82,6 @@ global-forbidden-words.json  可执行的全局禁用译法约束
 
 - `dictionary/**/*.xml`：用户自己合法取得或导出的官方英中 xTranslator XML；
 - `mods/**`：ESP / ESM / ESL、xTranslator XML、翻译成品与 MOD 局部工作文档；
-- `tools/xEdit/**`：本地 xEdit 安装；
-- `tools/term-rules/*.txt`：来源独立的第三方术语规则集；
 - `.work/`、`_tmp/` 与 Skill eval workspace：运行时和评测产物。
 
 这些目录保留 README 作为接口说明。详见 [`THIRD_PARTY.md`](THIRD_PARTY.md)。
